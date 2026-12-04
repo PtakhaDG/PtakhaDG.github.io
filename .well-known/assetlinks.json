@@ -10,5 +10,30 @@
         "DE:13:2B:2C:BD:8F:F5:4A:D3:0B:17:BB:B0:10:FC:16:24:ED:1F:7A:DB:C7:87:CC:F9:23:A0:36:67:85:71:A7"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.dgassistant.mobile.preview",
+      "sha256_cert_fingerprints": [
+        "DE:13:2B:2C:BD:8F:F5:4A:D3:0B:17:BB:B0:10:FC:16:24:ED:1F:7A:DB:C7:87:CC:F9:23:A0:36:67:85:71:A7"
+      ]
+    },
+    "relation_extensions": {
+      "delegate_permission/common.handle_all_urls": {
+        "dynamic_app_link_components": [
+          {
+            "/": "/dg-preview/"
+          },
+          {
+            "/": "*",
+            "exclude": true
+          }
+        ]
+      }
+    }
   }
 ]
